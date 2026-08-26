@@ -1,6 +1,9 @@
 {
   "name": "task-registry",
   "version": "0.1.0",
+  "description": "A durable, dependency-free task registry for multi-agent fleets.",
+  "author": "LowCode191 <LowCode191@users.noreply.github.com>",
+  "repository": "<repository-url>",
   "type": "module",
   "private": true,
   "exports": "./src/task-registry.js",

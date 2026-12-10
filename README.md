@@ -7,8 +7,8 @@ Independent agents need shared, durable work state: tasks must be created, claim
 Task Registry has no runtime dependencies. Clone the repository and run the example with Node.js 20 or newer—there is nothing to install:
 
 ```sh
-git clone <repository-url>
-cd task-tracker
+git clone https://github.com/LowCode191/task-registry.git
+cd task-registry
 node examples/task-lifecycle.mjs
 ```
 
